@@ -3,11 +3,10 @@
 * **Getting Started**
   * [Overview](/)
   * [How to Install a Section](getting-started/how-to-install.md)
-  * [OS 2.0 Compatibility & Safety](getting-started/theme-compatibility.md)
 
-* **Liquid Sections**
-  <!-- Add each new section doc below in alphabetical or launch order -->
-  * [Sticky Add to Cart Bar](sections/sticky-add-to-cart.md)
+* **Sections**
+  * **Footer**
+    * [SG - Footer 01](sections/footer/footer-01.md)
   * [Browse All Sections ↗](https://storegains.com/sections/)
 
 * **Services & Support**
