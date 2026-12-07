@@ -7,6 +7,7 @@
 * **Sections**
   * **Footer**
     * [SG - Footer 01](sections/footer/footer-01.md)
+    * [SG - Footer 02](sections/footer/footer-02.md)
   * [Browse All Sections ↗](https://storegains.com/sections/)
 
 * **Services & Support**
