@@ -6,7 +6,7 @@
 * **Suggested Filename:** `sg-footer-02.liquid`
 * **Compatibility:** Shopify Online Store 2.0 Themes
 * **Dependencies:** None (100% Zero JavaScript, single `.liquid` file)
-* **Live Demo:** <https://demo.storegains.com>
+* **Live Demo:** <[https://demo.storegains.com/page](https://demo.storegains.com/pages/footer-02)>
 
 ## 1. Installation Guide
 
